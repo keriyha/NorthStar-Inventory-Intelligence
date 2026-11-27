@@ -126,5 +126,3 @@ The following results are based on the simulated NorthStar inventory dataset.
 This project is under active development as part of a professional inventory control and supply chain analytics portfolio.
 
 Future versions will expand automation, analytical capabilities, data validation, and reporting functionality.
-
-docs: disclose development methodology and AI assistance
